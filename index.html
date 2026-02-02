@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triple Pourfection Menu</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            position: relative;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            position: relative;
+        }
+        .pouring-logo {
+            width: 250px; /* Adjust based on your image */
+            transform: rotate(-0deg);
+            margin-bottom: -20px;
+        }
+        .title {
+            font-size: 48px;
+            font-weight: bold;
+        }
+        .title span.blue { color: cyan; }
+        .title span.pink { color: rgb(213, 83, 148); }
+        .submenu {
+            font-size: 24px;
+            color: white;
+            border-bottom: 2px solid yellow;
+            padding-bottom: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 15px;
+        }
+        .item-name {
+            font-size: 20px;
+            color: cyan;
+            text-transform: uppercase;
+        }
+        .item-ingredients {
+            font-size: 14px;
+            color: white;
+            flex: 1;
+            margin-left: 10px;
+        }
+        .item-price {
+            font-size: 18px;
+            color: yellow;
+            white-space: nowrap;
+        }
+        .item-price span {
+            cursor: pointer; /* Indicates editability */
+        }
+        .payment {
+            text-align: center;
+        }
+        .payment-item {
+            margin: 20px 0;
+        }
+        .payment-logo {
+            width: 100px; /* Adjust as needed */
+            height: auto;
+        }
+        .payment-number {
+            font-size: 24px;
+            color: white;
+        }
+        .payment-name {
+            font-size: 18px;
+            color: white;
+        }
+        .side-label {
+            position: absolute;
+            font-size: 60px;
+            opacity: 0.1;
+            color: gray;
+            text-transform: uppercase;
+        }
+        .left-label { left: 10px; }
+        .right-label { right: 10px; }
+        .tequila { top: 100px; left: 10px; transform: rotate(-90deg); }
+        .whiskey { top: 200px; left: 10px; transform: rotate(-90deg); }
+        .beer { top: 300px; left: 10px; transform: rotate(-90deg); }
+        .vodka { top: 400px; left: 10px; transform: rotate(-90deg); }
+        .rum { top: 100px; right: 10px; transform: rotate(90deg); }
+        .gin { top: 200px; right: 10px; transform: rotate(90deg); }
+        .brandy { top: 300px; right: 10px; transform: rotate(90deg); }
+        /* Responsive for mobile */
+        @media (max-width: 600px) {
+            .title { font-size: 32px; }
+            .submenu { font-size: 20px; }
+            .item { flex-direction: column; align-items: flex-start; }
+            .item-price { margin-top: 5px; }
+            .side-label { font-size: 30px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="side-label tequila left-label">Tequila</div>
+    <div class="side-label whiskey left-label">Whiskey</div>
+    <div class="side-label beer left-label">Beer</div>
+    <div class="side-label vodka left-label">Vodka</div>
+    <div class="side-label rum right-label">Rum</div>
+    <div class="side-label gin right-label">Gin</div>
+    <div class="side-label brandy right-label">Brandy</div>
+
+    <div class="container">
+        <div class="header">
+            <img src="pouring-logo.png" alt="Pouring Cocktail Logo" class="pouring-logo">
+            <h1 class="title"><span class="blue">TRIPLE</span> <span class="pink">Pourfection</span></h1>
+        </div>
+
+        <section id="cocktail">
+            <h2 class="submenu">Cocktail Menu</h2>
+            <div class="item">
+                <span class="item-name">Blue Lagoon</span>
+                <span class="item-ingredients">Gin, Apple, Lemon, Mint, Sprite and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 8,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Golden Hour</span>
+                <span class="item-ingredients">Vodka, Orange, Mango, Grenadine, Sprite and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 8,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Lady Killer</span>
+                <span class="item-ingredients">Strettons, Vodka, Cranberry, Apple, Sprite and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 10,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Sweet Lips</span>
+                <span class="item-ingredients">Strettons, Coconut Rum, Mango, Strawberry, Soda water and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 9,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Mai Tai</span>
+                <span class="item-ingredients">Rum, Pineapple, Lime, Grenadine and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 8,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Sex on the Beach</span>
+                <span class="item-ingredients">Vodka, Cranberry, Orange, Strawberry and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 7,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Gin Fizz</span>
+                <span class="item-ingredients">Gin, Whispers of summer, Mango Sugar Syrup and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 7,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Mojito</span>
+                <span class="item-ingredients">White Rum, Lime, Mint, Sugar, Sprite and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 7,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Cosmopolitan</span>
+                <span class="item-ingredients">Vodka, Cranberry, Strawberry, Lime, Orange and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 7,500</span></span>
+            </div>
+        </section>
+
+        <section id="mocktail">
+            <h2 class="submenu">Mocktail Menu</h2>
+            <div class="item">
+                <span class="item-name">Soul Shaker</span>
+                <span class="item-ingredients">Mango, Orange, Cranberry, Strawberry and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 8,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Rock Shandy</span>
+                <span class="item-ingredients">Lemonade, Soda Water, Bitters, Lemon Slices and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 7,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Sunset Paradise</span>
+                <span class="item-ingredients">Pineapple, Grenadine, Whispers of Summer and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 7,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Lime Mojito</span>
+                <span class="item-ingredients">Green Grape Juice, Lime, Mint, Sprite and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 6,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Pink Passion</span>
+                <span class="item-ingredients">Strawberry Syrup, Passion Fruit, Tonic, Sprite, Lime, Orange and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 8,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Tropical Breeze</span>
+                <span class="item-ingredients">Pineapple, Orange, Grenadine, Lime and Crushed Ice</span>
+                <span class="item-price"><span contenteditable="true">K 7,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Mango Tango</span>
+                <span class="item-ingredients">Mango, Orange, Lime, Sprite and Ice</span>
+                <span class="item-price"><span contenteditable="true">K 6,500</span></span>
+            </div>
+        </section>
+
+        <section id="shots">
+            <h2 class="submenu">Shots Menu</h2>
+            <div class="item">
+                <span class="item-name">Cactus Jack</span>
+                <span class="item-ingredients">Shot of Cactus and 3 dashes of Pellegrini Bitters</span>
+                <span class="item-price"><span contenteditable="true">K 5,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Camaradas Brandy</span>
+                <span class="item-ingredients">Shot of Brandy and 3 dashes of Pellegrini Bitters</span>
+                <span class="item-price"><span contenteditable="true">K 3,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Coconut Rum</span>
+                <span class="item-ingredients">Shot of Rum and 3 dashes of Pellegrini Bitters</span>
+                <span class="item-price"><span contenteditable="true">K 2,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Vodka</span>
+                <span class="item-ingredients">Shot of Vodka and 3 dashes of Pellegrini Bitters</span>
+                <span class="item-price"><span contenteditable="true">K 2,500</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Strettons</span>
+                <span class="item-ingredients">Shot of Strettons and 3 dashes of Pellegrini Bitters</span>
+                <span class="item-price"><span contenteditable="true">K 3,000</span></span>
+            </div>
+            <div class="item">
+                <span class="item-name">Gin</span>
+                <span class="item-ingredients">Shot of Gin and 3 dashes of Pellegrini Bitters</span>
+                <span class="item-price"><span contenteditable="true">K 2,500</span></span>
+            </div>
+        </section>
+
+        <section id="payment">
+            <h2 class="submenu">Payment Methods</h2>
+            <div class="payment">
+                <div class="payment-item">
+                    <img src="airtel-logo.png" alt="Airtel Logo" class="payment-logo">
+                    <div class="payment-number"><span contenteditable="true">10017635</span></div>
+                    <div class="payment-name"><span contenteditable="true">Chifundo Davison</span></div>
+                </div>
+                <div class="payment-item">
+                    <img src="mpamba-logo.png" alt="Mpamba Logo" class="payment-logo">
+                    <div class="payment-number"><span contenteditable="true">2033434</span></div>
+                    <div class="payment-name"><span contenteditable="true">Chifundo Davison</span></div>
+                </div>
+                <div class="payment-item">
+                    <img src="nb-logo.png" alt="NB Logo" class="payment-logo">
+                    <div class="payment-number"><span contenteditable="true">1008415273</span></div>
+                    <div class="payment-name"><span contenteditable="true">Chifundo Davison</span></div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
